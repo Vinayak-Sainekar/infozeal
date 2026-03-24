@@ -1,7 +1,12 @@
 {
   "name": "elec-angu-node",
   "version": "0.0.0",
+  "main": "main.js",
   "scripts": {
+    "angular": "ng serve",
+    "backend": "node backend/server.js",
+    "electron": "electron .",
+    "dev": "concurrently \"npm run backend\" \"npm run angular\" \"npm run electron\"",
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
@@ -24,6 +29,8 @@
     "@angular/build": "^21.2.3",
     "@angular/cli": "^21.2.3",
     "@angular/compiler-cli": "^21.2.0",
+    "concurrently": "^9.2.1",
+    "electron": "^41.0.3",
     "jsdom": "^28.0.0",
     "prettier": "^3.8.1",
     "typescript": "~5.9.2",
